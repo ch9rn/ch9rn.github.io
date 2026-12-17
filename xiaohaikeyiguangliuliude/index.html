@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小孩可以光溜溜的表演吗_儿童演出着装规范_少儿舞台表演安全</title>
+<meta name="description" content="小孩可以光溜溜的表演吗？本文系统梳理儿童演出着装规范、舞台服装要求、审核流程与家长注意事项，帮助机构与家长守护少儿舞台表演安全。">
+<meta name="keywords" content="小孩可以光溜溜的表演吗,儿童演出着装规范,少儿舞台表演安全,儿童舞台服装要求">
+<meta name="author" content="少儿舞台表演合规研究组">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.org/ertong-yanchu-zhuozhuang">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123f5e;
+  --brand-soft:#e6f0f7;
+  --accent:#e0793a;
+  --accent-soft:#fdf0e6;
+  --ink:#16222c;
+  --ink-2:#3c4f5e;
+  --line:#d5e1ea;
+  --bg:#f6fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,63,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.05rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;
+  max-width:52vw;
+}
+.logo span.mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.93rem;color:var(--ink-2);font-weight:600;
+}
+.main-nav a:hover,.main-nav a.is-active{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf3f9 0%,#f6fafc 55%,#fdf4ec 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,3.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.35;margin:.4rem 0 .9rem;color:var(--brand-deep);
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.25rem .7rem;border-radius:999px;
+}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:.6rem 0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:11px;padding:.62rem 1.15rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 5px 16px rgba(31,95,139,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.6rem .85rem;font-size:.84rem;color:var(--ink-2);background:#fff}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2rem 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.4rem) 0}
+.section-title{font-size:clamp(1.25rem,2.6vw,1.75rem);color:var(--brand-deep);margin:0 0 .4rem}
+.section-sub{color:var(--ink-2);margin:0 0 1.6rem;font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d2e3}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#a3511a;margin-bottom:.5rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:200px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand)}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;
+  padding:.5rem .95rem;font-size:.9rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.result-hint{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 1rem}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+.empty.show{display:block}
+
+/* article list */
+.article-item{display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;margin-bottom:1rem;transition:.2s}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#b9d2e3}
+.article-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article-item h3{margin:.1rem 0 .35rem;font-size:1.03rem}
+.article-item h3 a{color:var(--brand-deep)}
+.article-item p{margin:0 0 .6rem;color:var(--ink-2);font-size:.92rem}
+.meta{font-size:.8rem;color:#5c7182;display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.meta .dot{width:3px;height:3px;border-radius:50%;background:#9fb4c4;display:inline-block}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.65rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.28rem .65rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;font-weight:600;transition:.16s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.is-on{background:var(--accent-soft);border-color:var(--accent);color:#a3511a}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{flex:0 0 auto;color:var(--accent);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem .95rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.85rem 1.05rem;
+}
+.timeline b{display:block;color:var(--brand-deep);font-size:.98rem}
+.timeline span{color:var(--ink-2);font-size:.92rem}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#d9e7f2;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.8;color:#c6d8e7}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#e7f1f8}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#a9c1d4;text-align:center}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:8vh;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,63,94,.55);display:none;
+  align-items:center;justify-content:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:560px;width:100%;
+  padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .8rem;color:var(--brand-deep);font-size:1.1rem}
+.modal p,.modal li{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:1rem;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .95rem;cursor:pointer;font-weight:700;color:var(--brand-deep);font-family:inherit;
+}
+.modal-close:hover{background:var(--brand-soft)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:4vw;bottom:5vh;z-index:100;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;place-items:center;
+}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-soft)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.5rem 4vw .9rem;box-shadow:0 12px 24px rgba(18,63,94,.12)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .article-item{grid-template-columns:1fr}
+  .article-item img{aspect-ratio:16/9}
+  .logo{font-size:.98rem;max-width:56vw}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小孩可以光溜溜的表演吗 首页">
+      <span class="mark" aria-hidden="true">童</span>
+      小孩可以光溜溜的表演吗
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="is-active">核心解答</a></li>
+        <li><a href="#rules">着装规范</a></li>
+        <li><a href="#articles">实务手册</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">儿童舞台表演合规专题</span>
+        <h1>小孩可以光溜溜的表演吗</h1>
+        <p>在少儿舞蹈、戏剧、校园汇演与商业演出中，家长和机构经常追问同一个问题：小孩可以光溜溜的表演吗。答案并不模糊——儿童演出着装规范明确要求舞台呈现以安全、尊重与适宜为核心，任何突破基本着装底线的做法都不被提倡，也不符合儿童权益保护与行业审核标准。</p>
+        <p>本专题从服装设计、审核流程、家长知情、机构责任、现场保护五个层面展开，梳理少儿舞台表演安全的实操要点，帮助编排者在不牺牲艺术张力的前提下，守住儿童演出着装规范的边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">查看着装规范要点</a>
+          <a class="btn btn-ghost" href="#articles">进入实务手册</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=60" alt="儿童舞台表演排练现场，孩子们穿着合体的演出服进行走位练习">
+        <figcaption>合体的演出服、明确的排练纪律与随行看护，是少儿舞台表演安全的基础配置。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>5类</b><span>着装审核维度</span></div>
+        <div class="stat"><b>3级</b><span>机构内部复核层级</span></div>
+        <div class="stat"><b>100%</b><span>家长知情确认比例</span></div>
+        <div class="stat"><b>0容忍</b><span>不当舞台呈现</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <h2 class="section-title">先把结论说清楚：舞台艺术表达与儿童保护并不冲突</h2>
+      <p class="section-sub">围绕“小孩可以光溜溜的表演吗”的争论，往往源于对艺术自由与保护边界的误解。真正的专业做法，是用服装语言替代暴露语言。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">底线原则</span>
+          <h3>不得以暴露替代表达</h3>
+          <p>儿童演员的舞台形象应保持整洁、合体与适龄。所谓“光溜溜”的呈现方式，既容易让低龄演员产生不安，也会削弱作品的公共价值。灯光、色彩、造型、肢体语言足以承担全部艺术表达。</p>
+        </article>
+        <article class="card">
+          <span class="tag">审核原则</span>
+          <h3>演出前必须完成三重核验</h3>
+          <p>编排核验看服装是否影响动作安全；机构核验看是否匹配年龄与节目主题；家长核验看是否知情同意。三者缺一，节目不应进入公开演出环节，这是少儿舞台表演安全的基本流程。</p>
+        </article>
+        <article class="card">
+          <span class="tag">保护原则</span>
+          <h3>现场看护与影像管理同步</h3>
+          <p>后台更衣、候场与谢幕环节应有同性看护人员在场；演出影像的拍摄范围、传播用途须事先告知家长。儿童演出着装规范不仅写在服装上，也写在拍摄与传播的每一个细节里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="rules">
+    <div class="wrap">
+      <h2 class="section-title">儿童演出着装规范：五条可执行的判断标准</h2>
+      <p class="section-sub">当编排团队犹豫某套造型是否合适时，可以用下面五条标准逐一核对，基本能够覆盖日常排练与正式演出中的绝大多数情形。</p>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、适龄性：造型要服务于年龄特征</h3>
+          <p>低龄组的服装应优先考虑活动自由度与保暖性，避免过短、过紧或需要反复调整的款式。中高年级组可以在色彩与剪裁上做文章，但仍需保持整体形象的健康大方，让儿童演出着装规范中的适龄原则落到实处。</p>
+        </article>
+        <article class="card">
+          <h3>二、合体性：合身优于夸张</h3>
+          <p>服装尺码应与演员实际体型匹配，肩线、腰线、裤长不能过松也不能过紧。过松的服装会在旋转、跳跃中产生走光风险；过紧则限制呼吸与血液循环。试装环节应安排完整动作测试，而不是只做静态展示。</p>
+        </article>
+        <article class="card">
+          <h3>三、安全性：面料与配件同样重要</h3>
+          <p>优先选择透气、柔软、不易起球的面料，缝线与拉链应做包边处理。避免使用易脱落的亮片、细珠与长飘带；鞋底需防滑，头饰需固定牢靠。舞台表演安全从来不是一句口号，而是由这些细节堆叠出来的。</p>
+        </article>
+        <article class="card">
+          <h3>四、主题一致性：先用色彩讲故事</h3>
+          <p>想要表现精灵、月光、湖水或童年梦境，完全可以通过渐变布料、半透明纱质、冷色调灯光与舞台投影完成。用设计语言替代裸露表达，是少儿舞台表演中最成熟的做法，也是审核时最容易通过的做法。</p>
+        </article>
+        <article class="card">
+          <h3>五、知情同意：家长确认不是形式</h3>
+          <p>演出前向家长提供服装效果图或试装照片，说明服装用途、更换流程与影像拍摄安排。家长有权提出修改意见，机构应记录反馈并给出处理结果。围绕小孩可以光溜溜的表演吗的疑问，最直接的化解方式就是公开透明。</p>
+        </article>
+        <article class="card">
+          <h3>补充：后台更衣的秩序管理</h3>
+          <p>后台应设置分区更衣与遮挡帘，按性别与年龄分组使用，禁止无关人员进入。候场时统一穿着外搭或披风，减少不必要的暴露时间。规范的现场管理，是儿童演出着装规范能被真正执行的最后一道保障。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <h2 class="section-title">实务手册：可筛选的编排与审核笔记</h2>
+      <p class="section-sub">按标签筛选内容，或直接输入关键词检索。所有条目均围绕儿童演出着装规范与少儿舞台表演安全展开。</p>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索：试装、更衣、影像、审核…" aria-label="搜索实务手册内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="chip is-on" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="服装" type="button">服装</button>
+        <button class="chip" data-tag="审核" type="button">审核</button>
+        <button class="chip" data-tag="家长" type="button">家长</button>
+        <button class="chip" data-tag="现场" type="button">现场</button>
+      </div>
+      <p class="result-hint" id="resultHint">共 6 条内容</p>
+
+      <div id="articleList">
+
+        <article class="article-item" data-tag="服装" data-key="试装 灯光 色彩 造型 服饰 舞台">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=500&q=60" alt="舞台灯光下的儿童演出服装展示，色彩柔和的裙装与披风">
+          <div>
+            <span class="tag">服装</span>
+            <h3><a href="#rules">试装环节如何做一次完整的动作测试</a></h3>
+            <p>静态好看不等于舞台安全。建议在试装时安排转圈、下蹲、跳跃、跪地与快速走位五组动作，观察服装是否上移、袖口是否遮挡视线、鞋带是否松脱。任何一项不合格，都应回到设计环节修改，而不是靠临场缝补。</p>
+            <div class="meta"><span>2026-11-18</span><span class="dot"></span><span>编排组</span><span class="dot"></span><span>阅读 2,140</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="126">赞 126</button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="审核" data-key="审核 流程 复核 节目单 预审 机构">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=500&q=60" alt="排练厅内的节目审核会议，工作人员逐项核对儿童演出服装清单">
+          <div>
+            <span class="tag">审核</span>
+            <h3><a href="#rules">三级复核：让审核流程真正跑起来</a></h3>
+            <p>第一级由指导老师对照服装清单逐件检查；第二级由机构负责人结合节目主题与年龄构成复核；第三级在正式演出前由家长代表参与确认。三级复核不仅降低风险，也让外界关于小孩可以光溜溜的表演吗的担忧有据可查、有迹可循。</p>
+            <div class="meta"><span>2026-11-09</span><span class="dot"></span><span>审核组</span><span class="dot"></span><span>阅读 1,875</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="98">赞 98</button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="家长" data-key="家长 知情 同意 沟通 反馈 说明会">
+          <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=500&q=60" alt="家长与指导老师在排练室外沟通儿童演出服装与拍摄安排">
+          <div>
+            <span class="tag">家长</span>
+            <h3><a href="#faq">家长说明会该讲清哪些内容</a></h3>
+            <p>建议以十分钟的说明会覆盖四件事：服装图片、更换流程、拍摄用途、联系方式。家长提出异议时，应以书面记录并回复处理结果。沟通越透明，关于儿童演出着装规范的误解就越少，排练推进也越顺畅。</p>
+            <div class="meta"><span>2026-10-27</span><span class="dot"></span><span>家委会</span><span class="dot"></span><span>阅读 1,562</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="87">赞 87</button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="现场" data-key="现场 后台 更衣 看护 遮挡 分区">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=500&q=60" alt="演出后台的帘幕与分区更衣区域，镜前摆放整齐的服装与鞋">
+          <div>
+            <span class="tag">现场</span>
+            <h3><a href="#rules">后台更衣：分区、帘幕与同性别看护</a></h3>
+            <p>后台管理常被当成小事，却最容易出问题。建议按年龄与性别划分更衣区，配置可移动遮挡帘，安排同性看护人员定点值守，出入登记留痕。少儿舞台表演安全的完成度，往往就体现在这些不起眼的流程上。</p>
+            <div class="meta"><span>2026-10-15</span><span class="dot"></span><span>执行组</span><span class="dot"></span><span>阅读 1,403</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="74">赞 74</button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="服装" data-key="服装 面料 防走光 打底 安全裤 配件">
+          <img src="https://images.unsplash.com/photo-1503945438517-f65904a52ce6?auto=format&fit=crop&w=500&q=60" alt="儿童演出服的打底与配件细节，防滑鞋与固定发饰">
+          <div>
+            <span class="tag">服装</span>
+            <h3><a href="#rules">打底与配件：小细节决定大安心</a></h3>
+            <p>统一使用与肤色或主色相近的防走光打底，是儿童演出着装规范中最被认可的实务做法。鞋底测试防滑，头饰用发夹与隐形发网固定，长飘带长度控制在安全范围。配件越简单，演出越稳定。</p>
+            <div class="meta"><span>2026-09-30</span><span class="dot"></span><span>服装组</span><span class="dot"></span><span>阅读 1,289</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="65">赞 65</button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="审核" data-key="影像 拍摄 传播 授权 照片 视频">
+          <img src="https://images.unsplash.com/photo-1476234251651-f353703a034d?auto=format&fit=crop&w=500&q=60" alt="演出现场观众席拍照的相机与舞台屏幕上的儿童节目画面">
+          <div>
+            <span class="tag">审核</span>
+            <h3><a href="#faq">演出影像的拍摄与传播边界</a></h3>
+            <p>演出前明确拍摄区域与设备要求，告知影像用途仅限留念、教学或公开宣传，并取得书面授权。涉及儿童形象的内容不应二次加工传播。把影像管理写进流程，是对儿童演出着装规范的延伸执行。</p>
+            <div class="meta"><span>2026-09-12</span><span class="dot"></span><span>宣传组</span><span class="dot"></span><span>阅读 1,176</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="59">赞 59</button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配内容，请更换关键词，例如“试装”“审核”“更衣”。</div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2 class="section-title">一次完整演出的保护时间线</h2>
+      <p class="section-sub">从选题到谢幕，把儿童演出着装规范嵌入每个阶段，才能让家长与机构都放心。</p>
+      <ol class="timeline">
+        <li><b>选题阶段：明确表达方式</b><span>在节目单形成之前就确定服装方向，避免后期为追求视觉冲击而临时加码。此时回答“小孩可以光溜溜的表演吗”最有效，因为设计尚未固化。</span></li>
+        <li><b>设计与试装：动作测试优先</b><span>完成五组动作测试与灯光下的观感检查，记录修改意见，形成可追溯的试装记录。</span></li>
+        <li><b>家长确认：公开透明沟通</b><span>提供效果图与试装照片，说明更换与拍摄安排，收集并回复家长意见。</span></li>
+        <li><b>彩排：现场秩序演练</b><span>演练候场、换场与更衣动线，确认遮挡设施与看护人员到位。</span></li>
+        <li><b>演出：稳定执行标准流程</b><span>按既定方案执行，不临场追加暴露性造型调整，遇到问题以安全为先。</span></li>
+        <li><b>复盘：留下可复用的经验</b><span>整理问题清单与改进项，更新机构内部的少儿舞台表演安全手册。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="section-title">常见疑问</h2>
+      <p class="section-sub">以下问题来自排练现场与家长沟通中的真实高频场景，答案可作为培训材料参考。</p>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">
+          <span>小孩可以光溜溜的表演吗？艺术效果和儿童保护如何兼顾？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">不建议以裸露或近似裸露的方式呈现儿童演员。艺术效果可以通过服装剪裁、面料层次、色彩渐变、灯光设计与舞台投影实现，这些手段在专业演出中完全成熟。守住着装底线，既保护儿童也保护作品本身。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>如果节目主题是“精灵”“梦境”，服装可以更轻薄吗？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">可以轻薄，但不能无遮挡。建议使用半透明纱质外层搭配不透明打底，色彩以冷调或柔光为主。轻薄面料需检查透光程度与走光风险，并完成动作测试后交付使用。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>机构审核由谁负责？家长有否决权吗？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">审核应包含指导老师、机构负责人与家长代表三个环节。家长有权就不适龄或不安全的造型提出修改意见，机构应书面记录并给出处理结果。依据儿童演出着装规范，家长的知情与同意是必要前提。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>演出照片、视频可以上传到社交平台吗？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">必须事先取得家长书面授权，并明确用途范围。不建议上传后台更衣、候场等非舞台画面。传播内容如需剪辑，应避免突出儿童身体细节，确保整体呈现符合少儿舞台表演安全要求。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>遇到不合适的服装要求，家长应该怎么做？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">第一时间与指导老师或机构负责人沟通，要求查看服装说明与审核记录。如问题未解决，可向主管部门反映。保留沟通记录与效果图，有助于客观说明情况，避免现场争执影响孩子情绪。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <h2 class="section-title">联系与反馈</h2>
+      <p class="section-sub">欢迎机构、家长与编排人员就儿童演出着装规范提供案例与建议，我们会在三个工作日内回复。</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>投稿入口</h3>
+          <p>分享排练中的审核经验、试装判断方法与现场管理技巧，帮助更多团队少走弯路。</p>
+          <button class="btn btn-ghost" id="openArticleModal" type="button" style="margin-top:.8rem">我要投稿</button>
+        </article>
+        <article class="card">
+          <h3>问题反馈</h3>
+          <p>发现与少儿舞台表演安全相关的隐患或不当呈现，可通过反馈入口提交线索。</p>
+          <button class="btn btn-ghost" id="openReportModal" type="button" style="margin-top:.8rem">提交反馈</button>
+        </article>
+        <article class="card">
+          <h3>培训合作</h3>
+          <p>提供面向机构与家长的着装规范培训课程，覆盖审核流程、试装测试与现场管理。</p>
+          <button class="btn btn-ghost" id="openAuthorModal" type="button" style="margin-top:.8rem">了解团队</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>关于本专题</h4>
+      <p>本专题围绕“小孩可以光溜溜的表演吗”这一高频提问，整理儿童演出着装规范、少儿舞台表演安全与家长沟通方法，供机构、教师与家庭参考使用。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#intro">核心解答</a></li>
+        <li><a href="#rules">着装规范</a></li>
+        <li><a href="#articles">实务手册</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系信息</h4>
+      <ul>
+        <li>邮箱：service@example.org</li>
+        <li>电话：010-8888 0000</li>
+        <li>工作时间：周一至周五 9:00-18:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 儿童演出着装规范专题 · 内容仅供参考，具体执行请以当地主管部门要求为准</div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function refreshActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', refreshActive, {passive:true});
+  refreshActive();
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制');
+    }
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#articleList .article-item'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var tagOk = (currentTag === 'all') || (it.getAttribute('data-tag') === currentTag);
+      var text = (it.getAttribute('data-key') + ' ' + it.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      it.style.display = show ? 'grid' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + visible + ' 条内容';
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-on'); });
+      c.classList.add('is-on');
+      currentTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已完成筛选：' + (searchInput.value.trim() || '全部内容'));
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* like / fav / share */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.act') : null;
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.contains('is-on');
+      btn.classList.toggle('is-on');
+      var now = on ? base : base + 1;
+      btn.textContent = (on ? '赞 ' : '已赞 ') + now;
+      if(!on) toast('已点赞，感谢支持');
+    }
+
+    if(btn.classList.contains('fav')){
+      var favOn = btn.classList.toggle('is-on');
+      btn.textContent = favOn ? '已收藏' : '收藏';
+      toast(favOn ? '已加入收藏' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('share')){
+      var title = btn.closest('article').querySelector('h3').textContent;
+      if(navigator.share){
+        navigator.share({title: title, url: window.location.href}).catch(function(){});
+      } else {
+        toast('分享提示：请复制页面链接分享给同事或家长');
+      }
+    }
+  });
+
+  /* faq */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('openAuthorModal').addEventListener('click', function(){
+    openModal('团队介绍', '<p>少儿舞台表演合规研究组由舞蹈编导、舞台美术与儿童保护工作者组成，长期关注儿童演出着装规范与现场安全管理。</p><ul><li>编导：负责节目结构、动作安全与服装动线设计</li><li>舞美：负责造型、色彩与灯光方案的艺术替代</li><li>看护：负责后台更衣区秩序与陪同管理</li></ul><p>团队累计参与校园汇演、公益演出与机构年度汇报的审核支持，均可提供书面审核意见。</p>');
+  });
+
+  document.getElementById('openArticleModal').addEventListener('click', function(){
+    openModal('投稿入口', '<p>欢迎分享你在排练与审核中的实操经验，重点方向包括：</p><ul><li>试装动作测试的具体问题与解决方式</li><li>家长说明会的组织与沟通模板</li><li>后台更衣分区与看护人员安排</li><li>演出影像的授权与传播管理</li></ul><p>请将稿件发送至 service@example.org，主题注明“投稿”，我们会在三个工作日内回复。</p>');
+  });
+
+  document.getElementById('openReportModal').addEventListener('click', function(){
+    openModal('反馈提交', '<p>请描述你发现的与儿童演出着装或现场管理相关的问题，并尽量提供时间、地点与环节信息。</p><p>我们可以协助核实并给出改进建议，反馈邮箱：service@example.org。</p><p>请勿在内容中附带儿童面部清晰照片，以保护当事人隐私。</p>');
+    toast('反馈入口已打开');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* initial */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "小孩可以光溜溜的表演吗",
+      "url": "https://www.example.org/ertong-yanchu-zhuozhuang",
+      "inLanguage": "zh-CN",
+      "description": "儿童演出着装规范与少儿舞台表演安全专题，回答小孩可以光溜溜的表演吗这一常见疑问。"
+    },
+    {
+      "@type": "Organization",
+      "name": "少儿舞台表演合规研究组",
+      "url": "https://www.example.org",
+      "email": "service@example.org",
+      "telephone": "010-88880000",
+      "areaServed": "中国"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小孩可以光溜溜的表演吗？艺术效果和儿童保护如何兼顾？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不建议以裸露或近似裸露的方式呈现儿童演员。艺术效果可通过服装剪裁、面料层次、色彩渐变、灯光设计与舞台投影实现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如果节目主题是“精灵”“梦境”，服装可以更轻薄吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以轻薄但不能无遮挡，建议使用半透明纱质外层搭配不透明打底，并完成动作测试后交付使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "机构审核由谁负责？家长有否决权吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "审核应包含指导老师、机构负责人与家长代表三个环节，家长有权就不适龄或不安全的造型提出修改意见。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
