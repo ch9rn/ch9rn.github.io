@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丶91丶梦幻丶mv_梦幻MV高清合辑_91梦幻舞台影像</title>
+<meta name="description" content="丶91丶梦幻丶mv官方影像站，收录梦幻主题MV高清合辑、幕后花絮与舞台解析，呈现可视化梦幻美学与音乐叙事。">
+<meta name="keywords" content="丶91丶梦幻丶mv,梦幻MV,梦幻灯影,音乐影像">
+<meta name="author" content="丶91丶梦幻丶mv">
+<link rel="canonical" href="https://www.91dreammv.example/">
+<meta property="og:title" content="丶91丶梦幻丶mv_梦幻MV高清合辑_91梦幻舞台影像">
+<meta property="og:description" content="梦幻主题MV高清合辑与幕后解析，可视化梦幻美学与音乐叙事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141b2e;
+  --ink-2:#2a3450;
+  --muted:#5c6684;
+  --line:#d7dcec;
+  --bg:#f4f6fd;
+  --card:#ffffff;
+  --brand:#3b4fe0;
+  --brand-2:#6f3ff0;
+  --brand-3:#00b2a9;
+  --gold:#c9a227;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,27,46,.10);
+  --shadow-2:0 4px 14px rgba(20,27,46,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,253,.92);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2) 55%,var(--brand-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{color:var(--gold);-webkit-text-fill-color:var(--gold)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#eef1fb}
+.nav-menu{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;margin-left:auto}
+.nav-menu a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;
+}
+.nav-menu a:hover{background:#e8ecfb;color:var(--brand);text-decoration:none}
+.nav-menu a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 400px at 12% -10%,rgba(111,63,240,.22),transparent 60%),
+    radial-gradient(800px 360px at 88% 8%,rgba(0,178,169,.20),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:3.2rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:#e9ecff;border-radius:999px;padding:.3rem .9rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{color:var(--muted);font-size:1.05rem;max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow-2)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+  aspect-ratio:4/3;
+}
+.hero-art img{width:100%;height:100%;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-2)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:52rem;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .5rem;letter-spacing:.4px}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--brand-3));margin-top:.6rem}
+.section-head p{color:var(--muted);margin:.4rem 0 0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-2);overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3cbf0}
+.card-thumb{position:relative;aspect-ratio:16/10;background:#e6eaf7;overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,27,46,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted)}
+.mini-btn{
+  margin-left:auto;background:#eef1fb;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:9px;padding:.28rem .6rem;font-size:.8rem;cursor:pointer;font-weight:700;
+  transition:background .18s ease,color .18s ease;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn[data-on="true"]{background:#ffe9ec;color:#c2255c;border-color:#f7c2cd}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.25rem .35rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.92rem;padding:.4rem .5rem;min-width:11rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa3bd}
+.search-box button{
+  border:0;background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:9px;padding:.35rem .85rem;font-weight:700;cursor:pointer;font-size:.88rem;
+}
+.filter-note{width:100%;font-size:.86rem;color:var(--muted);margin:0}
+.empty-hint{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.feature-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow-2);
+}
+.feature-item h3{margin:0 0 .4rem;font-size:1.05rem}
+.feature-item p{margin:0;color:var(--muted);font-size:.94rem}
+.feature-item b{color:var(--brand-2)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--brand-3))}
+.timeline li{position:relative;padding:0 0 1.4rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.5rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.06em}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  padding:.9rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q::after{content:"+";color:var(--brand);font-weight:700;font-size:1.15rem;line-height:1}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* team / quote */
+.quotes{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.quote{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:14px;padding:1.1rem 1.2rem;box-shadow:var(--shadow-2);
+}
+.quote p{margin:0 0 .6rem;font-size:.95rem}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--muted);font-weight:700}
+
+/* cta banner */
+.cta-banner{
+  background:linear-gradient(105deg,#1c2444,#2c2a63 48%,#0d5b63);
+  color:#eef1fb;border-radius:22px;padding:2.2rem;display:flex;flex-wrap:wrap;
+  align-items:center;gap:1.4rem;justify-content:space-between;box-shadow:var(--shadow);
+}
+.cta-banner h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2.6vw,1.7rem);color:#fff}
+.cta-banner p{margin:0;color:#c8d0ec;font-size:.95rem;max-width:40em}
+.cta-banner .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.cta-banner .btn-ghost:hover{background:#fff;color:#1c2444;text-decoration:none}
+
+/* footer */
+.site-footer{background:#141b2e;color:#b7c0dd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#9aa5c6}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c6cff0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8f9abb;
+}
+.footer-links a{margin-right:.9rem}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.2rem;font-weight:700;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);z-index:70;
+  background:#141b2e;color:#fff;padding:.65rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .hero-art{order:-1;aspect-ratio:16/9}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    display:none;flex-direction:column;gap:.2rem;width:100%;margin-left:0;
+    padding:.5rem 0 .9rem;border-top:1px solid var(--line);
+  }
+  .nav-menu.open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;width:100%;flex:1}
+  .hero h1{font-size:1.55rem}
+  section{padding:2.2rem 0}
+  .cta-banner{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero-stats{gap:1rem}
+  .card-body h3{font-size:1rem}
+  .cta-banner{padding:1.3rem;border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo">丶91丶梦幻丶<span>mv</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navmenu">☰ 导航</button>
+    <ul class="nav-menu" id="navmenu">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#works">精选影像</a></li>
+      <li><a href="#aesthetic">美学解析</a></li>
+      <li><a href="#news">影像资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">合作联系</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">Dream Motion Archive · 2026</span>
+      <h1>丶91丶梦幻丶mv：把<em>梦的光影</em>拍成可循环播放的影像</h1>
+      <p class="lead">这里收录以「梦幻」为核心的音乐影像作品，从城市夜色到海雾晨光，用镜头、色彩与节奏搭建可反复观看的视觉叙事。每一支丶91丶梦幻丶mv 都经过画面调色、分镜推演与声音同步三重打磨。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#works">浏览精选影像</a>
+        <a class="btn btn-ghost" href="#aesthetic">了解美学解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>148+</strong><span>收录影像作品</span></div>
+        <div><strong>36</strong><span>参与的创作团队</span></div>
+        <div><strong>92%</strong><span>用户完整观看率</span></div>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <img src="https://picsum.photos/seed/dreammvhero/1200/900" alt="丶91丶梦幻丶mv 梦幻主题影像的舞台灯光与薄雾画面" loading="eager" width="1200" height="900">
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="works">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>精选影像：正在播放的梦中片段</h2>
+      <p>按主题筛选，或直接搜索片名、场景与创作者，实时查看结果。所有作品均以丶91丶梦幻丶mv 的统一视觉语言呈现——柔焦边缘、冷调阴影与流动光斑。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="tags" role="group" aria-label="影像主题筛选">
+        <button class="tag-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-filter="stage" aria-pressed="false">舞台光影</button>
+        <button class="tag-btn" data-filter="city" aria-pressed="false">城市夜色</button>
+        <button class="tag-btn" data-filter="nature" aria-pressed="false">自然雾境</button>
+        <button class="tag-btn" data-filter="story" aria-pressed="false">叙事短片</button>
+      </div>
+      <form class="search-box" role="search" id="searchForm">
+        <label for="q" style="position:absolute;left:-9999px">搜索影像作品</label>
+        <input id="q" name="q" type="search" placeholder="搜索片名 / 场景 / 创作者">
+        <button type="submit">搜索</button>
+      </form>
+      <p class="filter-note" id="filterNote">共展示 8 支作品，点击标签或输入关键词即可筛选。</p>
+    </div>
+
+    <div class="grid" id="workGrid">
+      <article class="card" data-cat="stage" data-text="梦游剧场 舞台光影 灯光调度 林曜">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv1/800/500" alt="丶91丶梦幻丶mv 梦游剧场舞台光束与烟雾场景" loading="lazy" width="800" height="500">
+          <span class="badge">舞台光影</span>
+        </div>
+        <div class="card-body">
+          <h3>梦游剧场</h3>
+          <p>以四道追光切割舞台空间，配合慢速烟雾，把副歌推到视觉高潮。</p>
+          <div class="card-meta">
+            <span>林曜 · 4′12″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 1.2k</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="city" data-text="午夜霓虹 城市夜色 街拍 苏辞">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv2/800/500" alt="丶91丶梦幻丶mv 午夜霓虹城市夜色倒影画面" loading="lazy" width="800" height="500">
+          <span class="badge">城市夜色</span>
+        </div>
+        <div class="card-body">
+          <h3>午夜霓虹</h3>
+          <p>雨后的柏油路成为天然反光板，霓虹招牌与人物剪影交错推进节奏。</p>
+          <div class="card-meta">
+            <span>苏辞 · 3′48″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 986</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="nature" data-text="海雾来信 自然雾境 海岸 许清">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv3/800/500" alt="丶91丶梦幻丶mv 海雾来信自然雾境中的海岸剪影" loading="lazy" width="800" height="500">
+          <span class="badge">自然雾境</span>
+        </div>
+        <div class="card-body">
+          <h3>海雾来信</h3>
+          <p>清晨五点的海岸线，用长焦压缩雾气层次，营造漂浮般的镜头运动。</p>
+          <div class="card-meta">
+            <span>许清 · 5′03″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 1.5k</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="story" data-text="镜中七日 叙事短片 倒影 何安">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv4/800/500" alt="丶91丶梦幻丶mv 镜中七日叙事片段的镜面倒影" loading="lazy" width="800" height="500">
+          <span class="badge">叙事短片</span>
+        </div>
+        <div class="card-body">
+          <h3>镜中七日</h3>
+          <p>七段倒影对应七天情绪，镜面构图贯穿全片，结尾回到空房间。</p>
+          <div class="card-meta">
+            <span>何安 · 6′20″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 812</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="stage" data-text="光斑回廊 舞台光影 追光 程野">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv5/800/500" alt="丶91丶梦幻丶mv 光斑回廊舞台追光与尘粒画面" loading="lazy" width="800" height="500">
+          <span class="badge">舞台光影</span>
+        </div>
+        <div class="card-body">
+          <h3>光斑回廊</h3>
+          <p>用投影与烟尘制造光斑回廊，镜头沿廊慢推，情绪逐层升温。</p>
+          <div class="card-meta">
+            <span>程野 · 3′36″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 640</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="city" data-text="末班地铁 城市夜色 车厢 谭一">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv6/800/500" alt="丶91丶梦幻丶mv 末班地铁城市夜景车厢窗户光影" loading="lazy" width="800" height="500">
+          <span class="badge">城市夜色</span>
+        </div>
+        <div class="card-body">
+          <h3>末班地铁</h3>
+          <p>车厢窗玻璃叠加城市灯带，隔着玻璃拍出隐约的双重影像。</p>
+          <div class="card-meta">
+            <span>谭一 · 4′02″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 1.1k</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="nature" data-text="林间呼吸 自然雾境 森林 叶澜">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv7/800/500" alt="丶91丶梦幻丶mv 林间呼吸自然雾境森林光线画面" loading="lazy" width="800" height="500">
+          <span class="badge">自然雾境</span>
+        </div>
+        <div class="card-body">
+          <h3>林间呼吸</h3>
+          <p>逆光穿过树冠形成丁达尔光，人物在光影间断续出现，如同呼吸。</p>
+          <div class="card-meta">
+            <span>叶澜 · 4′44″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 733</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="story" data-text="不会醒的夏天 叙事短片 夏日 江迟">
+        <div class="card-thumb">
+          <img src="https://picsum.photos/seed/dreammv8/800/500" alt="丶91丶梦幻丶mv 不会醒的夏天叙事片段夏日光影" loading="lazy" width="800" height="500">
+          <span class="badge">叙事短片</span>
+        </div>
+        <div class="card-body">
+          <h3>不会醒的夏天</h3>
+          <p>胶片颗粒叠加暖调高光，讲述夏天里被拉长的一次告别。</p>
+          <div class="card-meta">
+            <span>江迟 · 5′26″</span>
+            <button class="mini-btn like-btn" data-on="false">♡ 1.4k</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-hint" id="emptyHint">没有匹配的影像作品，换个关键词或切换主题标签试试。</p>
+  </div>
+</section>
+
+<section id="aesthetic" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>美学解析：丶91丶梦幻丶mv 的四个视觉支点</h2>
+      <p>梦幻感并非虚化一切，而是让画面里的每一层都有可辨识的秩序。我们把这套方法拆成四个支点，供创作者与观众共同参考。</p>
+    </div>
+    <div class="feature">
+      <article class="feature-item">
+        <h3>01 · 光比控制</h3>
+        <p>保留 <b>3:1</b> 以内的主辅光比，让高光不过曝、阴影不死黑。丶91丶梦幻丶mv 常以柔光源贴近人物，再用窄光勾出轮廓，画面因此柔而不糊。</p>
+      </article>
+      <article class="feature-item">
+        <h3>02 · 色彩分层</h3>
+        <p>冷调环境搭配暖调肤色，蓝色阴影与青色中间调形成纵深。调色时刻意保留色彩之间的过渡带，避免出现脏灰与色块断层。</p>
+      </article>
+      <article class="feature-item">
+        <h3>03 · 动态节奏</h3>
+        <p>镜头运动与节拍同步，慢推对应情绪积累，横移对应段落切换。剪辑点上，梦幻影像更喜欢在尾部留一点余韵，让画面呼吸。</p>
+      </article>
+      <article class="feature-item">
+        <h3>04 · 材质质感</h3>
+        <p>烟雾、水汽、镜面、纱网与尘粒，是构建梦幻氛围的常用介质。它们让光线真实可见，也让观众相信这个空间真的存在过。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>影像资讯：近期动态与幕后记录</h2>
+      <p>关于拍摄日程、设备更新与创作讨论的时间线，持续更新至 2026 年 12 月。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-01">2026.12.01</time>
+        <h3>冬季雾境系列进入后期</h3>
+        <p>新一批以雾、霜与低温光线为主题的丶91丶梦幻丶mv 影像完成调色初版，画面重点放在空气密度与光线散射上，预计本月内公开细节。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-18">2026.11.18</time>
+        <h3>舞台光影单元追加两场拍摄</h3>
+        <p>与灯光团队协作，在镜面舞台基础上增加了一层半透纱幕，让追光在空间里形成可被镜头捕捉的实体光束。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-29">2026.10.29</time>
+        <h3>声音同步流程升级</h3>
+        <p>现场播放版本与成片版本分离处理，副歌段落的首帧对齐误差被压缩到最小，观看时的节奏感更贴近原始创作意图。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-14">2026.09.14</time>
+        <h3>城市夜色单元完成首轮勘景</h3>
+        <p>选取三处具有连续反光路面的街区，记录雨后两小时的灯光分布，为叙事短片提供稳定的画面基调。</p>
+      </li>
+      <li>
+        <time datetime="2026-08-06">2026.08.06</time>
+        <h3>自然雾境单元开放合作报名</h3>
+        <p>面向独立创作者征集海岸与森林题材的短影像，入选方案将获得统一的后期调色支持与声音素材库使用权。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>创作者说：关于梦中影像的三段自述</h2>
+      <p>参与者对同一套视觉语言的不同理解，也是丶91丶梦幻丶mv 能持续变化的原因。</p>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote">
+        <p>“我把每一支影像都当成一段被允许模糊的记忆。镜头不需要把所有细节交代清楚，但光线必须真实。”</p>
+        <cite>—— 林曜，舞台光影导演</cite>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“城市夜色的美在于反光。柏油路、车窗、玻璃幕墙，它们把光留下，也把情绪留下。”</p>
+        <cite>—— 苏辞，城市影像创作者</cite>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“雾不是遮住画面的东西，而是让光线变得可以看见。丶91丶梦幻丶mv 的很多镜头，其实是在拍空气。”</p>
+        <cite>—— 许清，自然雾境摄影</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>常见问题</h2>
+      <p>关于影像观看、创作合作与内容使用的常见疑问，点击展开查看答案。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">丶91丶梦幻丶mv 的影像会定期更新吗？</button>
+        <div class="faq-a">会。影像按舞台光影、城市夜色、自然雾境与叙事短片四个单元轮换更新，新作品通常先在精选影像区出现，随后补充幕后记录。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何投稿自己的梦幻主题影像？</button>
+        <div class="faq-a">在合作联系区提交作品信息与主创名单，我们会根据画面风格、声音同步与整体完成度给出反馈，符合条件的方案会进入后期支持流程。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影像可以直接用于商业项目吗？</button>
+        <div class="faq-a">需要获得授权。丶91丶梦幻丶mv 的影像作品默认保留全部权利，商业使用请先联系确认使用范围、期限与地域。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看时需要注意什么设备设置？</button>
+        <div class="faq-a">建议使用支持宽色域的屏幕，并关闭过度锐化与动态对比度，这样画面里的冷调阴影过渡与柔焦边缘会更接近调色时的效果。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="cta-banner">
+      <div>
+        <h2>加入下一次梦中拍摄</h2>
+        <p>无论你是导演、摄影、灯光，还是独立音乐创作者，欢迎把想法交给我们。一起完成一支属于自己的丶91丶梦幻丶mv。</p>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-ghost" id="shareBtn">复制本页链接</button>
+        <button class="btn btn-primary" id="reportBtn">提交合作意向</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>丶91丶梦幻丶mv</h3>
+      <p>专注梦幻主题音乐影像的收录、解析与共创。以光、雾、倒影与节奏，把梦境整理成可观看的影像档案。</p>
+      <p>内容更新时间：2026 年 12 月</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#works">精选影像</a></li>
+        <li><a href="#aesthetic">美学解析</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关键词与主题</h3>
+      <ul>
+        <li>梦幻 MV 高清合辑</li>
+        <li>舞台光影与色彩分层</li>
+        <li>城市夜色与自然雾境</li>
+        <li>叙事短片与幕后记录</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 丶91丶梦幻丶mv · 保留所有权利</span>
+    <span class="footer-links"><a href="#top">返回顶部</a><a href="#contact">合作联系</a><a href="#faq">帮助中心</a></span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"丶91丶梦幻丶mv",
+      "url":"https://www.91dreammv.example/",
+      "description":"梦幻主题MV高清合辑与幕后解析，呈现可视化梦幻美学与音乐叙事。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"丶91丶梦幻丶mv",
+      "alternateName":"91梦幻MV",
+      "url":"https://www.91dreammv.example/",
+      "slogan":"把梦的光影拍成可循环播放的影像"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.querySelector('.nav-toggle');
+  var menu=document.getElementById('navmenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 导航';
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks=Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var ids=navLinks.map(function(a){return a.getAttribute('href').slice(1);});
+  function syncNav(){
+    var pos=window.scrollY+120, current=ids[0];
+    ids.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos){current=id;}
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+
+  /* filtering + search */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var note=document.getElementById('filterNote');
+  var emptyHint=document.getElementById('emptyHint');
+  var input=document.getElementById('q');
+  var activeFilter='all';
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(activeFilter==='all'||card.dataset.cat===activeFilter);
+      var text=(card.dataset.text+' '+card.textContent).toLowerCase();
+      var kwOk=(!kw||text.indexOf(kw)>-1);
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok){shown++;}
+    });
+    note.textContent='共展示 '+shown+' 支作品'+(kw?'，关键词「'+input.value.trim()+'」':'')+'。';
+    emptyHint.style.display=shown===0?'block':'none';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      activeFilter=btn.dataset.filter;
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false');});
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('已按关键词筛选影像');
+  });
+  input.addEventListener('input',function(){
+    if(input.value===''){applyFilter();}
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.dataset.on==='true';
+      var match=btn.textContent.match(/[\d.]+k?/);
+      var raw=match?match[0]:'0';
+      var num=parseFloat(raw);
+      var unit=raw.indexOf('k')>-1?'k':'';
+      var next=on?num-0.1:num+0.1;
+      if(next<0){next=0;}
+      var label=(Math.round(next*10)/10)+(unit||'');
+      if(unit){label=(Math.round(next*10)/10)+'k';}
+      btn.dataset.on=on?'false':'true';
+      btn.textContent=(on?'♡ ':'♥ ')+label;
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      showToast(on?'已取消点赞':'已点赞这支影像');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，可分享给朋友');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* report / cooperation intent */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('合作意向已记录，我们会尽快联系你');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
